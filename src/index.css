@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #FAF5EB;
+    color: #1f2937;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Fraunces', Georgia, serif;
+  }
+}
+
+.font-hand {
+  font-family: 'Caveat', cursive;
+}
+
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.perspective-1600 {
+  perspective: 1600px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Warm Sketchbook Dot Grid on #FAF5EB */
+.sketchbook-dots {
+  background-color: #FAF5EB;
+  background-image: radial-gradient(rgba(120, 100, 80, 0.18) 1.25px, transparent 1.25px);
+  background-size: 20px 20px;
+}
+
+/* Subtle Graph Paper */
+.craft-grid {
+  background-color: #F5EDE0;
+  background-image:
+    linear-gradient(to right, rgba(160, 130, 100, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(160, 130, 100, 0.09) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Tactile Sticker & Polaroid Shadows */
+.sticker-shadow {
+  box-shadow: 0 10px 25px -5px rgba(40, 30, 20, 0.14), 0 4px 10px -4px rgba(40, 30, 20, 0.08);
+}
+
+.polaroid-shadow {
+  box-shadow: 0 18px 38px -10px rgba(35, 25, 15, 0.18), 0 4px 12px rgba(35, 25, 15, 0.08);
+}
+
+/* Subtle paper texture for the spiral notebook flip card */
+.notebook-paper {
+  background-color: #fffef9;
+  background-image: radial-gradient(rgba(0, 0, 0, 0.05) 1px, transparent 0);
+  background-size: 16px 16px;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF5EB;
+}
+::-webkit-scrollbar-thumb {
+  background: #d6cbbd;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff5a1f;
+}
